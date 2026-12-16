@@ -200,7 +200,7 @@ describe("install procedure", () => {
     });
 
     it("adds matlabroot bin folder to path and sets matlabroot output", async () => {
-        const matlabRoot = "/opt/hostedtoolcache/MATLAB/9.13.0/x64/MATLAB_R2022b/matlab.root";
+        const matlabRoot = "/opt/hostedtoolcache/MATLAB/9.13.0/x64/MATLAB_R2027a/matlab.root";
         matlabGetMatlabRootMock.mockReturnValue(matlabRoot);
         await expect(doInstall()).resolves.toBeUndefined();
         expect(matlabGetMatlabRootMock).toHaveBeenCalledWith(
