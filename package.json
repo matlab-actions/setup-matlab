@@ -40,5 +40,10 @@
         "ts-jest": "^29.4.1",
         "ts-node": "^10.9.2",
         "typescript": "^5.9.2"
+    },
+    "overrides": {
+        "glob@10": {
+            "minimatch": "^11.0.8"
+        }
     }
 }
